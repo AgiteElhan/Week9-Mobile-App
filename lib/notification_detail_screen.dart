@@ -10,8 +10,8 @@ class NotificationDetailScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final extraData = Map<String,dynamic>.from(data)
-      ..remove(title)
-      ..remove(body);
+      ..remove('title')
+      ..remove('body');
     return Scaffold(
       appBar: AppBar(
         title: const Text('Detail notif'),
