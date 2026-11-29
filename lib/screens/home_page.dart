@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:pertemuan_9/widget/info_row.dart';
+import 'package:pertemuan_9/fcm_token_card.dart';
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
@@ -16,7 +17,7 @@ class HomePage extends StatelessWidget {
         foregroundColor: Colors.white,
         centerTitle: true,
       ),
-      body: Center(
+      body: SingleChildScrollView(
         child: Padding(
           padding: const EdgeInsets.all(24),
           child: Card(
@@ -97,7 +98,9 @@ class HomePage extends StatelessWidget {
                           )
                         ),
                     ),
-                  )
+                  ),
+                  const SizedBox(height: 16),     // <-- BARU
+                  const FcmTokenCard(),
                 ],
               ),
             ),
