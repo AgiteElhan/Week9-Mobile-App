@@ -1,12 +1,11 @@
 import 'dart:convert';
 
+import 'package:firebase_core/firebase_core.dart';
 import 'package:firebase_messaging/firebase_messaging.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
-import 'package:pertemuan_9/firebase_options.dart';
 import 'package:pertemuan_9/notification_detail_screen.dart';
-import 'package:pertemuan_9/notification_service.dart';
-import 'package:firebase_core/firebase_core.dart';
+import 'package:pertemuan_9/firebase_options.dart';
 
 final GlobalKey<NavigatorState> navigatorKey = GlobalKey<NavigatorState>();
 @pragma('vm:entry-point')
