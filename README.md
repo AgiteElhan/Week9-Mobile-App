@@ -1,17 +1,100 @@
-# pertemuan_9
+# Tugas pertemuan 9 – Implementasi Firebase Cloud Messaging (FCM)
 
-A new Flutter project.
+## Deskripsi Project
 
-## Getting Started
+Tugas ini merupakan tugas praktikum Flutter yang membahas implementasi Firebase Cloud Messaging (FCM) untuk mengirim dan menerima notifikasi.
 
-This project is a starting point for a Flutter application.
+Pada tugas ini, notifikasi dikirim melalui backend menggunakan PHP, kemudian Firebase Cloud Messaging meneruskan notifikasi tersebut ke aplikasi Flutter yang berjalan di Android Emulator.
 
-A few resources to get you started if this is your first Flutter project:
+Tujuan dari tugas ini adalah memahami bagaimana cara menghubungkan backend PHP dengan aplikasi Flutter menggunakan Firebase Cloud Messaging.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Teknologi yang Digunakan
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- **Flutter** 
+- **Dart** 
+- **Firebase Core** 
+- **Firebase Cloud Messaging (FCM)** 
+- **Flutter Local Notifications** 
+- **PHP** 
+
+
+## Fitur yang Dibuat
+
+1. **Login dan Home Page**  
+   Pengguna dapat masuk ke aplikasi dan melihat halaman utama.
+
+2. **Menampilkan FCM Token**  
+   Aplikasi mengambil token FCM dari Firebase yang digunakan sebagai identitas tujuan pengiriman notifikasi.
+
+3. **Mengirim Notifikasi dari Backend PHP**  
+   Backend PHP digunakan untuk mengirim notifikasi ke Firebase Cloud Messaging menggunakan HTTP v1 API.
+
+4. **Menerima Notifikasi**  
+   Aplikasi Flutter dapat menerima notifikasi dalam kondisi foreground maupun background.
+
+5. **Menampilkan Detail Notifikasi**  
+   Ketika notifikasi dibuka, aplikasi menampilkan halaman detail yang berisi judul, isi pesan, dan data tambahan yang dikirim dari backend.
+
+6. **Menyalin FCM Token**  
+   Pengguna dapat menyalin token FCM melalui tombol yang tersedia di halaman aplikasi.
+
+## Alur Kerja Aplikasi
+
+1. Aplikasi Flutter dijalankan dan terhubung dengan Firebase.
+2. Firebase menghasilkan FCM Token untuk perangkat.
+3. Token tersebut digunakan sebagai tujuan pengiriman notifikasi dari backend PHP.
+4. Backend PHP mengirimkan payload notifikasi ke Firebase Cloud Messaging.
+5. Firebase meneruskan notifikasi ke perangkat yang dituju.
+6. Aplikasi Flutter menerima dan menampilkan notifikasi.
+7. Pengguna dapat membuka notifikasi untuk melihat detail pesan.
+
+## Contoh Notifikasi
+
+Notifikasi yang dikirim melalui backend PHP:
+![Halaman Notif Detail](assets/notif_detail.png)
+## Cara Menjalankan Project
+
+### 1. Menjalankan Aplikasi Flutter
+
+Pastikan Flutter dan Android Emulator sudah tersedia.
+
+Buka terminal pada folder project Flutter, kemudian jalankan:
+
+```bash
+flutter pub get
+flutter run
+```
+
+### 2. Menjalankan Backend PHP
+
+Masuk ke folder backend PHP melalui terminal:
+
+```bash
+cd backend
+```
+
+Kemudian jalankan server PHP:
+
+```bash
+php -S 0.0.0.0:8000
+```
+
+Backend dapat diakses melalui browser menggunakan:
+
+```text
+http://localhost:8000
+```
+
+### 3. Mengirim Notifikasi
+
+1. Jalankan aplikasi Flutter pada emulator.
+2. Salin FCM Token yang muncul pada aplikasi.
+3. Pastikan backend PHP sudah berjalan.
+4. Kirim notifikasi melalui halaman backend PHP.
+5. Periksa emulator untuk memastikan notifikasi berhasil diterima.
+
+## Catatan
+
+- Backend PHP dan aplikasi Flutter berada dalam satu repository, tetapi disimpan dalam folder yang berbeda.
+- File kredensial Firebase Service Account tidak disertakan dalam repository karena bersifat rahasia.
+- Untuk mengakses backend dari Android Emulator, gunakan alamat `10.0.2.2` sebagai pengganti `localhost` jika aplikasi perlu melakukan request ke server lokal.
