@@ -1,6 +1,6 @@
 # Tugas pertemuan 9 – Implementasi Firebase Cloud Messaging (FCM)
 
-## Deskripsi Project
+## Deskripsi Tugs
 
 Tugas ini merupakan tugas praktikum Flutter yang membahas implementasi Firebase Cloud Messaging (FCM) untuk mengirim dan menerima notifikasi.
 
@@ -50,8 +50,12 @@ Tujuan dari tugas ini adalah memahami bagaimana cara menghubungkan backend PHP d
 
 ## Contoh Notifikasi
 
-Notifikasi yang dikirim melalui backend PHP:
-![Halaman Notif Detail](assets/notif_detail.png)
+Berikut merupakan tampilan notifikasi yang berhasil dikirim melalui backend PHP dan diterima oleh aplikasi Flutter.
+
+### Halaman Detail Notifikasi
+
+![Halaman Detail Notifikasi](assets/notif_detail.png)
+
 ## Cara Menjalankan Project
 
 ### 1. Menjalankan Aplikasi Flutter
